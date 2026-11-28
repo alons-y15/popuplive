@@ -1,1 +1,72 @@
-
+[
+  {
+    "id": "ccsakura-2026-11-seongsu",
+    "title": "Cardcaptor Sakura Collab Café",
+    "title_ko": "카드캡터 사쿠라 콜라보 카페",
+    "start": "2026-11-11",
+    "end": "2026-11-29",
+    "city": "Seoul",
+    "area": "Seongsu",
+    "venue": "MUSINSA Space Seoul Forest",
+    "address_ko": "서울 성동구 서울숲2길 43",
+    "address_en": "43 Seoulsup 2-gil, Seongdong-gu, Seoul",
+    "description": "A Sakura and Tomoyo tea party collab café. Try 6 character-themed drinks and original Japanese tea party goods. Orders come with a free coaster and postcard.",
+    "official_url": "https://m.place.naver.com/popupstore/1430244939/home"
+  },
+  {
+    "id": "medicube-forevercherry-2026-07-myeongdong",
+    "title": "medicube × Forever Cherry Pop-up",
+    "title_ko": "메디큐브 X 포에버체리 팝업",
+    "start": "2026-07-24",
+    "end": "2026-11-30",
+    "city": "Seoul",
+    "area": "Myeong-dong",
+    "venue": "Shinsegae Duty Free Myeongdong, 10F",
+    "address_ko": "서울 중구 퇴계로 77, 신세계면세점 명동점 10층",
+    "address_en": "10F, Shinsegae Duty Free Myeongdong, 77 Toegye-ro, Jung-gu, Seoul",
+    "description": "A pink beauty pop-up where medicube and Forever Cherry team up. See medicube products styled with Forever Cherry's look in one space.",
+    "official_url": "https://www.instagram.com/p/Da6xqwoEeVG/"
+  },
+  {
+    "id": "lensme-2026-10-apgujeong",
+    "title": "LENSME Apgujeong Dosan Pop-up",
+    "title_ko": "렌즈미 압구정도산점 팝업 이벤트",
+    "start": "2026-10-24",
+    "end": "2026-11-30",
+    "city": "Seoul",
+    "area": "Apgujeong",
+    "venue": "LENSME Apgujeong Dosan",
+    "address_ko": "서울 강남구 선릉로155길 29",
+    "address_en": "29 Seolleung-ro 155-gil, Gangnam-gu, Seoul",
+    "description": "A pop-up event at the LENSME Apgujeong Dosan store. Get 2 points for a pre-visit reservation plus up to 20 points by purchase amount, for up to 22 points toward 1-day lenses.",
+    "official_url": "https://m.place.naver.com/popupstore/1018791879/home"
+  },
+  {
+    "id": "abletrike-2026-02-yuseong",
+    "title": "Able Trike Daejeon Shinsegae Pop-up",
+    "title_ko": "에이블트라이크 대전신세계 백화점 팝업",
+    "start": "2026-02-27",
+    "end": "2026-11-30",
+    "city": "Daejeon",
+    "area": "Yuseong",
+    "venue": "Daejeon Shinsegae Art & Science, 4F",
+    "address_ko": "대전 유성구 엑스포로 1, 대전 신세계 4층",
+    "address_en": "4F, Daejeon Shinsegae, 1 Expo-ro, Yuseong-gu, Daejeon",
+    "description": "An Able Trike pop-up store on the 4th floor of Daejeon Shinsegae Art & Science.",
+    "official_url": "https://www.instagram.com/able_trike_official/"
+  },
+  {
+    "id": "valuto-2025-12-apgujeong",
+    "title": "Valuto Coffee Apgujeong Pop-up",
+    "title_ko": "발루토커피 압구정 팝업",
+    "start": "2025-12-19",
+    "end": "2026-12-18",
+    "city": "Seoul",
+    "area": "Apgujeong",
+    "venue": "Valuto Coffee Apgujeong, 1F",
+    "address_ko": "서울 강남구 언주로174길 17, 1층",
+    "address_en": "1F, 17 Eonju-ro 174-gil, Gangnam-gu, Seoul",
+    "description": "A year-long Valuto Coffee pop-up in Apgujeong. Enjoy carefully brewed coffee and desserts at a relaxed pace.",
+    "official_url": "https://m.place.naver.com/popupstore/2068055916/home"
+  }
+]
