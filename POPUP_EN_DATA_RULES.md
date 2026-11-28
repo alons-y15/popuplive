@@ -32,7 +32,7 @@
 | `address_en` | string | 영어 주소. 확실하지 않으면 넣지 않는다(없으면 사이트가 `address_ko`를 표시함). | `"43 Seoulsup 2-gil, Seongdong-gu, Seoul"` |
 | `lat` | number | 위도. 소수점 4자리 이상. 따옴표 없이 숫자로. | `37.5447` |
 | `lng` | number | 경도. 소수점 4자리 이상. 따옴표 없이 숫자로. | `127.0438` |
-| `official_url` | string | 공식 안내 페이지(브랜드 공지, 공식 SNS 게시물 등). `https://`로 시작. | `"https://..."` |
+| `official_url` | string | 공식 안내 페이지(브랜드 공지, 공식 SNS 게시물 등). `https://`로 시작. 공식 안내 페이지가 없으면 해당 팝업의 네이버 플레이스 모바일 URL(`https://m.place.naver.com/...`, PC URL 아님)을 쓴다. 공식 페이지가 여러 개면 SNS를 우선한다. | `"https://..."` |
 | `hours` | string | 운영시간. 24시간제, `HH:MM–HH:MM`. 요일별로 다르면 짧게 영어로 적는다. | `"10:30–20:30"` |
 
 ### 넣지 않는 필드
