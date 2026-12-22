@@ -104,6 +104,14 @@
     "link": "https://m.place.naver.com/popupstore/3391518634/home"
   },
   {
+    "title": "플레이인더박스 성수 팝업",
+    "startDate": "26.09.11",
+    "endDate": "26.12.27",
+    "location": "서울 성동구 연무장길 27",
+    "content": "포켓몬 30주년 기념 굿즈와 포켓몬 카드, 다양한 캐릭터 굿즈를 만날 수 있어요. 운영시간은 10:30부터 20:30까지예요.",
+    "link": "https://www.instagram.com/playinthebox_official/"
+  },
+  {
     "title": "더얀 XYZ POP UP-걱정마울어도돼사실산타는없거든",
     "startDate": "26.12.01",
     "endDate": "26.12.28",
@@ -192,14 +200,6 @@
     "link": "https://www.instagram.com/p/DgKRDMhkci_/"
   },
   {
-    "title": "플레이인더박스 성수 팝업",
-    "startDate": "26.09.11",
-    "endDate": "26.12.31",
-    "location": "서울 성동구 연무장길 27",
-    "content": "포켓몬 30주년 기념 굿즈와 포켓몬 카드, 다양한 캐릭터 굿즈를 만날 수 있어요. 운영시간은 10:30부터 20:30까지예요.",
-    "link": "https://www.instagram.com/playinthebox_official/"
-  },
-  {
     "title": "롱테이크 팝업",
     "startDate": "26.10.01",
     "endDate": "26.12.31",
@@ -222,14 +222,6 @@
     "location": "서울 성동구 뚝섬로9길 16",
     "content": "한국 디저트 브랜드 가치서울의 팝업이에요. SNS에 업로드하면 약과 1개를 줘요. 토요일과 일요일은 쉬어요.",
     "link": "https://www.instagram.com/kachi_seoul/"
-  },
-  {
-    "title": "도레도레 성수팝업스토어",
-    "startDate": "26.11.18",
-    "endDate": "26.12.31",
-    "location": "서울 성동구 성수이로7가길 19 1층",
-    "content": "서울에서만 먹을 수 있는 도레도레 모찌 치즈케이크를 판매하는 팝업이에요.",
-    "link": "https://m.place.naver.com/popupstore/3739373565"
   },
   {
     "title": "테라로사 홀리데이 프로모션",
@@ -350,6 +342,14 @@
     "location": "서울 성동구 연무장17길 5 1층",
     "content": "일러스트레이터 Sanha Park가 그린 파리의 겨울 거리를 담은 루에브르 홀리데이 메종이에요. 그림 속 풍경으로 이어지는 공간을 만날 수 있어요.",
     "link": "https://www.instagram.com/maisonloeuvre/reel/Df6upi0zXfV/"
+  },
+  {
+    "title": "도레도레 성수팝업스토어",
+    "startDate": "26.11.18",
+    "endDate": "27.02.28",
+    "location": "서울 성동구 성수이로7가길 19 1층",
+    "content": "서울에서만 먹을 수 있는 도레도레 모찌 치즈케이크를 판매하는 팝업이에요.",
+    "link": "https://m.place.naver.com/popupstore/3739373565"
   },
   {
     "title": "피에르 에르메 파리 롯데백화점 인천점 팝업",
