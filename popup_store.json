@@ -48,6 +48,22 @@
     "link": "https://www.instagram.com/railcube.korea"
   },
   {
+    "title": "성수 피더린 블루 크리스마스 팝업 (성수 도레미약국)",
+    "startDate": "26.12.18",
+    "endDate": "26.12.24",
+    "location": "서울 성동구 성수이로 75 성수 도레미약국",
+    "content": "도레미약국에서 피더린 스킨케어와 립밤 3종을 만나볼 수 있어요. 파란 크리스마스 트리 포토존과 미니게임도 마련돼 있어요.",
+    "link": "https://invite.pyderin.com/guide"
+  },
+  {
+    "title": "Seoul Glow Society 크리스마스 마켓",
+    "startDate": "26.12.23",
+    "endDate": "26.12.24",
+    "location": "서울 성동구 연무장15길 11 에스팩토리 D동",
+    "content": "성수 에스팩토리에서 뷰티·패션·라이프스타일 브랜드가 함께하는 크리스마스 마켓이에요. 제품 체험과 공연 등도 예고됐어요.",
+    "link": "https://www.newswire.co.kr/newsRead.php?no=1048326"
+  },
+  {
     "title": "응메네코 베이커리 팝업스토어",
     "startDate": "26.11.27",
     "endDate": "26.12.25",
@@ -62,6 +78,14 @@
     "location": "서울 영등포구 국제금융로 15 IFC몰~파크원간 지하공공보도",
     "content": "모던하우스의 크리스마스 팝업 '매지컬 크리스마스'가 IFC몰에서 열려요. 사전 예약 시 머그와 접시 세트 증정, 비밀 미션 완료 시 오너먼트 증정, 100% 당첨 시크릿 드로우와 팝업 한정 단독 할인 상품이 있어요.",
     "link": "https://www.instagram.com/modernhouse_korea"
+  },
+  {
+    "title": "루미뚱이 성수 팝업스토어 - 메리머드 크리스마스",
+    "startDate": "26.12.19",
+    "endDate": "26.12.25",
+    "location": "서울 성동구 연무장길 106 1층",
+    "content": "순천 캐릭터 루미와 뚱이가 꾸민 크리스마스 팝업이에요. 캐릭터 굿즈와 포토존, 스탬프 투어를 즐길 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3934997910/home"
   },
   {
     "title": "아이스토어 12월 홀리데이 프로모션",
@@ -112,12 +136,60 @@
     "link": "https://www.instagram.com/playinthebox_official/"
   },
   {
+    "title": "벨벳바니 성수 무신사뷰티스페이스1 팝업스토어",
+    "startDate": "26.12.16",
+    "endDate": "26.12.27",
+    "location": "서울 성동구 연무장길 81 1층 무신사 뷰티스페이스1",
+    "content": "벨벳바니와 무신사 뷰티가 함께 여는 크리스마스 팝업이에요. 베티바니와 함께 꾸민 공간에서 벨벳바니의 향을 만나볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3925485867/home"
+  },
+  {
+    "title": "듀이데저트 X 로우페탈 팝업",
+    "startDate": "26.12.18",
+    "endDate": "26.12.27",
+    "location": "서울 성동구 연무장17길 10 LCDC 3층",
+    "content": "듀이데저트와 로우페탈이 LCDC에서 함께 여는 팝업이에요. 잠든 백조와 얼어붙은 꽃잎을 모티프로 한 겨울 컬렉션을 만나볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1302715377/home"
+  },
+  {
+    "title": "비로프 성수 팝업스토어",
+    "startDate": "26.12.21",
+    "endDate": "26.12.27",
+    "location": "서울 성동구 동일로 119 j&k빌딩 1층",
+    "content": "비로프의 반려견 목줄과 리드줄 등 가죽 산책용품을 만나볼 수 있어요. 반려견과 함께 방문해 제품을 착용해 볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3915848835/home"
+  },
+  {
     "title": "더얀 XYZ POP UP-걱정마울어도돼사실산타는없거든",
     "startDate": "26.12.01",
     "endDate": "26.12.28",
     "location": "서울 성동구 연무장길 37-21",
     "content": "THE YANN XYZ 성수1호점의 12월 팝업이에요. 패션, 라이프스타일, 액세서리, 디저트 등 다양한 브랜드가 입점하는 복합 팝업 공간이에요",
     "link": "https://www.instagram.com/xyz.collab"
+  },
+  {
+    "title": "페이블 팝업 - UNFINISHED FABLE",
+    "startDate": "26.12.01",
+    "endDate": "26.12.28",
+    "location": "서울 성동구 연무장17길 10 LCDC SEOUL",
+    "content": "향수 브랜드 페이블의 첫 팝업이에요. LCDC SEOUL에서 자연과 기술, 향을 주제로 꾸민 공간을 둘러보고 향수를 맡아볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1645385351/home"
+  },
+  {
+    "title": "몰든 샘플세일 팝업",
+    "startDate": "26.12.15",
+    "endDate": "26.12.28",
+    "location": "서울 성동구 연무장길 17 1층 스토리칸 성수",
+    "content": "스토리칸 성수에서 몰든의 샘플 세일이 열려요. 액세서리부터 티셔츠, 스웨트웨어, 아우터까지 다양한 제품을 만나볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1348140308/home"
+  },
+  {
+    "title": "성수 피더린 블루 크리스마스 팝업 (성수 혼약국)",
+    "startDate": "26.12.25",
+    "endDate": "26.12.29",
+    "location": "서울 성동구 연무장길 60 성수 혼약국",
+    "content": "혼약국에서 이어지는 피더린의 크리스마스 팝업이에요. 스킨케어 제품과 립밤 3종을 체험할 수 있어요.",
+    "link": "https://invite.pyderin.com/guide"
   },
   {
     "title": "UGG 성수 팝업",
@@ -134,6 +206,22 @@
     "location": "제주 제주시 연북로 461 올리브영 제주연북로점",
     "content": "올리브영 제주연북로점에서 2026 올리브영 어워즈 수상 상품을 한자리에서 만나볼 수 있어요.",
     "link": "https://corp.oliveyoung.com/ko/newsroom/editorial/387"
+  },
+  {
+    "title": "렌즈미 연말 팝업: LENSME AWARDS",
+    "startDate": "26.12.18",
+    "endDate": "26.12.30",
+    "location": "서울 성동구 연무장길 16-2",
+    "content": "렌즈미 성수점에서 올해 인기 렌즈를 한자리에서 만나볼 수 있어요. 구매 금액에 따라 증정 혜택이 달라요.",
+    "link": "https://www.lens-me.com/shop/page.php?ps_code=TJNVLLRYQC"
+  },
+  {
+    "title": "토리든 팝업",
+    "startDate": "26.11.29",
+    "endDate": "26.12.30",
+    "location": "서울 성동구 성수이로 108 올리브영 뷰티 맨션 성수",
+    "content": "올리브영 어워즈 수상 제품을 직접 써보고, 코르티스 포토존과 퍼즐 게임도 체험할 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1799240681/home"
   },
   {
     "title": "에이블트라이크 대전신세계 백화점 팝업",
@@ -240,6 +328,30 @@
     "link": "https://m.place.naver.com/popupstore/2067076967/home"
   },
   {
+    "title": "오브제바이쿤달 팝업 - Holiday Wishes",
+    "startDate": "26.12.01",
+    "endDate": "26.12.31",
+    "location": "서울 성동구 뚝섬로13길 33 원밀리언 댄스스튜디오 1층",
+    "content": "오브제바이쿤달의 홀리데이 향 제품과 리아킴과 함께 개발한 핸드워시·핸드크림을 만나볼 수 있어요. 소원 트리와 포토존도 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1236770591/home"
+  },
+  {
+    "title": "리에티 성수테라스점 팝업",
+    "startDate": "26.06.01",
+    "endDate": "26.12.31",
+    "location": "서울 성동구 성수일로 40 1층",
+    "content": "리에티 성수테라스점에서 여는 팝업이에요. 매장에서 리에티의 안경과 선글라스를 둘러볼 수 있어요.",
+    "link": "https://rieti.co.kr/"
+  },
+  {
+    "title": "Jackery Energy Oasis.",
+    "startDate": "26.12.24",
+    "endDate": "27.01.01",
+    "location": "서울 성동구 성수이로 72 1층 플레이엑스 차봇",
+    "content": "잭커리 제품을 체험하고 겨울 캠핑 콘셉트의 포토존, 핸드드립 커피 체험, 미니 영화관을 둘러볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1486503074/home"
+  },
+  {
     "title": "정토이즈 X 신세계백화점 대구점 팝업",
     "startDate": "26.12.11",
     "endDate": "27.01.03",
@@ -256,12 +368,52 @@
     "link": "https://visitjeju.net/kr/festival/view?contentsid=CNTS_300000000014403"
   },
   {
+    "title": "강남언니 성수 팝업 < 노화전당포 >",
+    "startDate": "26.12.30",
+    "endDate": "27.01.03",
+    "location": "서울 성동구 서울숲2길 43 무신사 스페이스 서울숲",
+    "content": "서울숲에 문을 여는 이야기 체험 팝업이에요. 전당포 콘셉트의 공간에서 내 이야기를 털어놓고 앞으로의 모습을 그려볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3756049575/home"
+  },
+  {
+    "title": "청월당 : 달빛서원",
+    "startDate": "26.12.31",
+    "endDate": "27.01.03",
+    "location": "서울 성동구 아차산로 116 노바포탈",
+    "content": "웹툰처럼 사주를 풀어주는 청월당의 성수 팝업이에요. 사주 체험과 한복 포토존, 소원 이벤트를 즐길 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3337150227/home"
+  },
+  {
     "title": "메이드바이 X 완소클럽 팝업 - 놀러와! 완소 디저트 타운",
     "startDate": "26.11.05",
     "endDate": "27.01.04",
     "location": "서울 성동구 서울숲길 38 메이드바이 성수점 2층",
     "content": "메이드바이 성수점에서 열리는 완소클럽 팝업이에요. 디저트를 닮은 캐릭터 굿즈와 콜라보 상품을 포함한 신상품 9종을 만날 수 있어요.",
     "link": "https://www.instagram.com/p/DfHXhbxRb_B/"
+  },
+  {
+    "title": "성수 윈터 뷰티 트립 이벤트",
+    "startDate": "26.12.21",
+    "endDate": "27.01.04",
+    "location": "서울 성동구 성수이로7가길 15 (성수동2가)",
+    "content": "성수의 뷰티 플래그십 다섯 곳을 돌며 방문 미션과 구매 이벤트에 참여할 수 있어요. 1월 1일은 일부 매장 휴무로 이벤트를 쉬어요.",
+    "link": "https://m.place.naver.com/popupstore/1595570721/home"
+  },
+  {
+    "title": "러퓸 더 기프트 호텔",
+    "startDate": "26.12.18",
+    "endDate": "27.01.10",
+    "location": "서울 성동구 연무장길 35 STAGE35 성수 1~3층",
+    "content": "호텔 콘셉트로 꾸민 1~3층에서 러퓸의 향을 맡아볼 수 있어요. 핸드크림 6종 시향과 편지 쓰기, 포토존도 마련돼 있어요.",
+    "link": "https://luvfume.com/"
+  },
+  {
+    "title": "키득키득 팝업",
+    "startDate": "26.12.19",
+    "endDate": "27.01.11",
+    "location": "서울 성동구 성수이로 62 무신사 메가스토어 성수 1층 팝업존",
+    "content": "무신사 메가스토어 성수에서 여는 키득키득 팝업이에요. 블라인드박스와 현장 의류 뽑기를 체험할 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/1136503250/home"
   },
   {
     "title": "CUEREN HOLIDAY POP-UP",
@@ -272,12 +424,28 @@
     "link": "https://www.instagram.com/cueren_official"
   },
   {
+    "title": "몬치치해피윈터페스티벌 팝업스토어",
+    "startDate": "26.12.25",
+    "endDate": "27.01.17",
+    "location": "서울 성동구 연무장15길 11 에스팩토리 D동 1층",
+    "content": "겨울 옷을 입은 해피 윈터 몬치치 인형과 굿즈를 만나볼 수 있어요. 몬치치와 사진을 찍을 수 있는 포토존도 마련돼 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3677748847/home"
+  },
+  {
     "title": "2026 기억 저장소 - SEED VAULT 26 팝업",
     "startDate": "26.11.21",
     "endDate": "27.01.24",
     "location": "서울 성동구 연무장1길 7-1 T 팩토리 성수 1층 & 지하 1층",
     "content": "T 팩토리 성수에서 2026년의 기억을 모으고 결산하는 팝업이에요. 같은 기간 마당에서는 '화이트 보물 트리'도 만날 수 있어요. 입장 마감은 19:30이에요.",
     "link": "https://www.instagram.com/reel/DfmB6COB86v/"
+  },
+  {
+    "title": "짱구는 못말려 전시 - 놀자! 시공간 대모험",
+    "startDate": "26.10.17",
+    "endDate": "27.01.24",
+    "location": "서울 성동구 연무장5길 9-29 스테이지 비밀 성수",
+    "content": "짱구와 떡잎마을 방범대가 시공간에 휩쓸리는 이야기를 따라가는 체험 전시예요. 전시 곳곳에서 미니게임과 미션을 즐길 수 있어요.",
+    "link": "https://be-mill.com/products/view/AK9G084N1H"
   },
   {
     "title": "무아스 팝업스토어 신세계백화점 대전점",
@@ -302,6 +470,22 @@
     "location": "인천 연수구 송도국제대로 123 현대프리미엄아울렛 송도점 지하1층 에키노마에 옆",
     "content": "디저트 브랜드 터틀턴의 정성스럽게 만든 구움 디저트를 만날 수 있는 팝업이 현대프리미엄아울렛 송도점에서 열려요.",
     "link": "https://www.ehyundai.com/mobile/dmInfo.do?utm_source=naver&utm_medium=place&evntCrdCd=E7402610513153&s=740"
+  },
+  {
+    "title": "디즈니 스타라이트 빌리지",
+    "startDate": "26.12.08",
+    "endDate": "27.01.31",
+    "location": "서울 성동구 연무장15길 11 에스팩토리 D동 1층",
+    "content": "에스팩토리에서 디즈니와 마블 캐릭터를 테마로 꾸민 겨울 팝업이에요. 포토존과 캐릭터 굿즈를 만나볼 수 있어요.",
+    "link": "https://shop.novera.town/disney"
+  },
+  {
+    "title": "기묘한 이야기 팝업",
+    "startDate": "26.12.04",
+    "endDate": "27.02.01",
+    "location": "서울 성동구 연무장5길 9-29 (성수동2가) 렉트 커먼즈 성수",
+    "content": "넷플릭스 시리즈 기묘한 이야기 10주년 공식 팝업이에요. 시리즈 속 공간을 재현한 체험존과 포토존, 공식 굿즈를 만나볼 수 있어요.",
+    "link": "https://ko.myfavy.co.kr/popups/6afa63a92f1cf3d90a8f30f5"
   },
   {
     "title": "온그리디언츠 팝업",
@@ -352,6 +536,22 @@
     "link": "https://m.place.naver.com/popupstore/3739373565"
   },
   {
+    "title": "포토이즘 x 렌시스",
+    "startDate": "26.09.29",
+    "endDate": "27.02.28",
+    "location": "서울 성동구 연무장길 44 2층",
+    "content": "렌시스 성수점 2층에서 마법소녀 콘셉트 포토존과 촬영 소품을 만나볼 수 있어요. 렌즈를 구매하면 포토이즘을 무료로 촬영할 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/3423133614/home"
+  },
+  {
+    "title": "도레도레 팝업 @카페 파벤점",
+    "startDate": "26.11.18",
+    "endDate": "27.02.28",
+    "location": "서울 성동구 성수이로 65 (성수동2가, 협성빌딩) 1층 카페 파벤",
+    "content": "카페 파벤에서 도레도레의 서울모찌치즈케이크를 맛볼 수 있어요. 매장에서 드실 때는 1인 1음료 주문이 필요해요.",
+    "link": "https://dore-mochi-cake-guide.redbetta132.chatgpt.site/index-ko?lang=ko"
+  },
+  {
     "title": "피에르 에르메 파리 롯데백화점 인천점 팝업",
     "startDate": "26.10.13",
     "endDate": "27.03.31",
@@ -374,6 +574,14 @@
     "location": "서울 성동구 성수이로7가길 20-1",
     "content": "AZIP의 뷰티 팝업이 성수에서 열려요",
     "link": "https://azipmall.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/62951"
+  },
+  {
+    "title": "프라포투투 성수 팝업스토어 2",
+    "startDate": "26.11.10",
+    "endDate": "27.04.10",
+    "location": "서울 성동구 연무장17길 6 1F FRA422",
+    "content": "연무장17길의 FRA422 1층에서 프라포투투의 향 제품을 만나볼 수 있어요.",
+    "link": "https://m.place.naver.com/popupstore/2097851150/home"
   },
   {
     "title": "헤이딜러 ZERO 오프라인 센터 제주점",
